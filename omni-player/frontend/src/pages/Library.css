@@ -1,0 +1,589 @@
+/* Library.css — Fully responsive layout */
+
+/* ── GRID LAYOUT ─────────────────────────────────────────────────────────── */
+.app-layout {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  grid-template-rows: 1fr 90px;
+  min-height: 100vh;
+  height: 100vh;
+  background: linear-gradient(180deg, #656565 0%, #002343 100%);
+  color: white;
+  font-family: 'Saira', sans-serif;
+  overflow: hidden;
+}
+
+/* ── SIDEBAR ─────────────────────────────────────────────────────────────── */
+.sidebar {
+  background: rgba(0, 0, 0, 0.4);
+  grid-row: 1 / 2;
+  grid-column: 1 / 2;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  overflow-y: auto;
+  transition: transform 0.3s ease;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Saira Stencil One', sans-serif;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.sidebar-logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.nav-item {
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.nav-item:hover {
+  color: white;
+  background: rgba(255,255,255,0.07);
+}
+
+.nav-item.active {
+  font-weight: 700;
+  color: white;
+}
+
+/* ── MAIN CONTENT ────────────────────────────────────────────────────────── */
+.main-content {
+  grid-row: 1 / 2;
+  grid-column: 2 / 3;
+  padding: clamp(20px, 4vw, 40px) clamp(20px, 5vw, 60px);
+  overflow-y: auto;
+}
+
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.content-header h2 {
+  font-size: clamp(22px, 4vw, 32px);
+  margin: 0;
+  color: white;
+}
+
+.add-track-btn {
+  background: #3a8d9b;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-family: 'Saira', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  white-space: nowrap;
+}
+.add-track-btn:hover {
+  background: #2e7280;
+  transform: translateY(-1px);
+}
+
+/* ── TABLE ───────────────────────────────────────────────────────────────── */
+.table-container {
+  background: rgba(43, 40, 60, 0.6);
+  border-radius: 20px;
+  padding-bottom: 20px;
+  overflow: hidden;
+  /* Allow horizontal scroll on very small screens */
+  overflow-x: auto;
+}
+
+.track-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 480px;
+}
+
+.track-table th {
+  padding: 18px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+}
+
+.track-table td {
+  padding: 14px 20px;
+  font-size: 15px;
+}
+
+/* Zebra rows */
+.track-table tbody tr:nth-child(odd) {
+  background: rgba(255, 255, 255, 0.07);
+}
+.track-table tbody tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.12);
+}
+.track-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transition: background 0.15s;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px !important;
+  color: rgba(255,255,255,0.5);
+  font-style: italic;
+}
+
+.action-cells {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-family: 'Saira', sans-serif;
+  padding: 2px 4px;
+  transition: opacity 0.2s;
+}
+.view-btn:hover  { text-decoration: underline; }
+.delete-btn:hover { opacity: 0.65; }
+.separator { color: rgba(255, 255, 255, 0.3); }
+
+/* ── PAGINATION ──────────────────────────────────────────────────────────── */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Saira', sans-serif;
+  padding: 7px 18px;
+  border-radius: 20px;
+  transition: background 0.2s;
+}
+.page-btn:hover:not(:disabled) {
+  background: rgba(255,255,255,0.2);
+}
+.page-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* ── OBSERVATION PANEL (admin only, lives in the sidebar) ─────────────────── */
+.obs-panel {
+  margin: 12px 12px 0;
+  background: rgba(0,0,0,0.35);
+  border-radius: 10px;
+  padding: 12px 14px;
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.obs-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.obs-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2bc8d4;
+  margin: 0;
+}
+
+.obs-badge {
+  background: #e74c3c;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.obs-empty {
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+  text-align: center;
+  margin: 8px 0;
+}
+
+.obs-card {
+  background: rgba(255,255,255,0.06);
+  border-left: 3px solid #e74c3c;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+}
+
+.obs-card--resolved {
+  border-left-color: rgba(255,255,255,0.2);
+  opacity: 0.5;
+}
+
+.obs-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.obs-reason {
+  font-size: 11px;
+  font-weight: 700;
+  color: #f39c12;
+}
+
+.obs-reason--muted {
+  color: rgba(255,255,255,0.4);
+}
+
+.obs-resolve-btn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 10px;
+  padding: 2px 8px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.obs-resolve-btn:hover { background: #2ecc71; }
+.obs-resolve-btn:disabled { opacity: 0.5; cursor: default; }
+
+.obs-user {
+  font-size: 12px;
+  margin: 2px 0;
+  color: white;
+}
+
+.obs-email {
+  color: rgba(255,255,255,0.5);
+  font-size: 11px;
+}
+
+.obs-details {
+  font-size: 11px;
+  color: rgba(255,255,255,0.6);
+  margin: 3px 0;
+  line-height: 1.4;
+}
+
+.obs-time {
+  font-size: 10px;
+  color: rgba(255,255,255,0.35);
+  margin: 2px 0 0;
+}
+
+.obs-section-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(255,255,255,0.3);
+  margin: 10px 0 4px;
+}
+
+/* ── PLAYER BAR ──────────────────────────────────────────────────────────── */
+.player-bar {
+  grid-row: 2 / 3;
+  grid-column: 1 / 3;
+  background: #0a1118;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 clamp(16px, 4vw, 40px);
+  position: relative;
+}
+
+.player-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(500px, 55%);
+  gap: 10px;
+}
+
+.play-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.play-buttons button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: transform 0.15s;
+}
+.play-buttons button:hover {
+  transform: scale(1.1);
+}
+
+.play-btn {
+  background: white !important;
+  color: black !important;
+  border-radius: 50% !important;
+  width: 36px;
+  height: 36px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px !important;
+}
+
+.progress-bar-container { width: 100%; }
+
+.progress-line {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 40%;
+  background: white;
+  border-radius: 2px;
+}
+
+.volume-control {
+  position: absolute;
+  right: clamp(16px, 4vw, 40px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 10px;
+  gap: 5px;
+  color: rgba(255,255,255,0.7);
+}
+
+.volume-line {
+  height: 3px;
+  width: 70px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+}
+.volume-fill {
+  height: 100%;
+  width: 70%;
+  background: white;
+  border-radius: 2px;
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .app-layout {
+    grid-template-columns: 200px 1fr;
+  }
+
+  .sidebar {
+    gap: 30px;
+    padding: 20px 14px;
+  }
+
+  .sidebar-logo {
+    font-size: 18px;
+  }
+  .sidebar-logo img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr 80px;
+
+    /* Lock the app to the exact height of the screen */
+    height: 100vh;
+    height: 100dvh; /* 100dvh accounts for mobile browser URL bars hiding/showing */
+    overflow: hidden; /* Prevent the full page from scrolling */
+  }
+
+  .sidebar {
+    grid-row: 1;
+    grid-column: 1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 12px;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.6);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    min-height: unset;
+    z-index: 10;
+  }
+
+  /* 2. Hide the text "Omni" to save space, keep just the logo */
+  .sidebar-logo span {
+    display: none;
+  }
+  .sidebar-logo img {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* 3. Make the links swipeable left-to-right */
+  .sidebar-nav {
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap: nowrap; /* Prevent wrapping */
+    overflow-x: auto;  /* Allow horizontal swiping */
+    justify-content: flex-start;
+    /* Hide the ugly scrollbar */
+    scrollbar-width: none;
+  }
+  .sidebar-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* 4. Style the links as modern UI "pills" */
+  .nav-item {
+    font-size: 13px;
+    padding: 6px 14px;
+    background: rgba(255, 255, 255, 0.1); /* Subtle background */
+    border-radius: 20px;
+    white-space: nowrap; /* Keep text on one line */
+    transition: background 0.2s;
+  }
+
+  /* Make the active page pop out clearly */
+  .nav-item.active {
+    background: white;
+    color: black;
+    font-weight: 700;
+  }
+
+  .main-content {
+    grid-row: 2;
+    grid-column: 1;
+
+    /* Make the content fill the middle row, but scroll internally if it overflows */
+    height: 100%;
+    overflow-y: auto;
+    padding: 16px 12px;
+  }
+
+  .player-bar {
+    grid-row: 3;
+    grid-column: 1;
+    height: 80px;
+    position: relative; /* Change this from 'sticky' since the grid now holds it in place */
+  }
+
+  .volume-control {
+    display: none; /* Too cramped on mobile */
+  }
+
+  .player-controls {
+    width: 80%;
+  }
+}
+
+/* Mobile - 2 */
+@media (max-width: 640px) {
+  /* ... your existing mobile styles ... */
+
+  /* --- ADD THIS: Transform table into cards --- */
+  .table-container {
+    background: transparent; /* Remove background on mobile so cards pop */
+    padding-bottom: 0;
+  }
+
+  .track-table {
+    min-width: 0; /* Forces the table to shrink to the screen size */
+  }
+
+  .track-table thead {
+    display: none; /* Hide the top headers */
+  }
+
+  .track-table, .track-table tbody, .track-table tr, .track-table td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Style each row as a card */
+  .track-table tr {
+    background: rgba(43, 40, 60, 0.8) !important;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    padding: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* Style each cell as a flex row */
+  .track-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: right;
+  }
+
+  .track-table td:last-child {
+    border-bottom: none;
+  }
+
+  /* Inject the label on the left side of the cell */
+  .track-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: left;
+    margin-right: 15px;
+  }
+
+  .action-cells {
+    justify-content: flex-end;
+  }
+}

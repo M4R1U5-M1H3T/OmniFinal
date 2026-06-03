@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1776450885010" clover="3.2.0">
+  <project timestamp="1776450885010" name="All files">
+    <metrics statements="258" coveredstatements="221" conditionals="162" coveredconditionals="136" methods="54" coveredmethods="40" elements="474" coveredelements="397" complexity="0" loc="258" ncloc="258" packages="6" files="14" classes="14"/>
+    <package name="src">
+      <metrics statements="16" coveredstatements="14" conditionals="2" coveredconditionals="1" methods="3" coveredmethods="2"/>
+      <file name="app.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\app.js">
+        <metrics statements="16" coveredstatements="14" conditionals="2" coveredconditionals="1" methods="3" coveredmethods="2"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="11" count="117" type="stmt"/>
+        <line num="12" count="117" type="stmt"/>
+        <line num="13" count="117" type="stmt"/>
+        <line num="14" count="117" type="cond" truecount="1" falsecount="1"/>
+        <line num="15" count="117" type="stmt"/>
+        <line num="18" count="2" type="stmt"/>
+        <line num="20" count="2" type="stmt"/>
+        <line num="22" count="2" type="stmt"/>
+        <line num="23" count="0" type="stmt"/>
+        <line num="24" count="0" type="stmt"/>
+        <line num="27" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.controllers">
+      <metrics statements="34" coveredstatements="26" conditionals="18" coveredconditionals="12" methods="11" coveredmethods="8"/>
+      <file name="generator.controller.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\controllers\generator.controller.js">
+        <metrics statements="10" coveredstatements="2" conditionals="6" coveredconditionals="0" methods="3" coveredmethods="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="6" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="7" count="0" type="stmt"/>
+        <line num="8" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="9" count="0" type="stmt"/>
+        <line num="13" count="0" type="stmt"/>
+        <line num="14" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="15" count="0" type="stmt"/>
+        <line num="19" count="0" type="stmt"/>
+        <line num="22" count="2" type="stmt"/>
+      </file>
+      <file name="statistics.controller.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\controllers\statistics.controller.js">
+        <metrics statements="7" coveredstatements="7" conditionals="2" coveredconditionals="2" methods="3" coveredmethods="3"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="7" count="10" type="stmt"/>
+        <line num="12" count="17" type="stmt"/>
+        <line num="13" count="17" type="cond" truecount="2" falsecount="0"/>
+        <line num="14" count="15" type="stmt"/>
+        <line num="19" count="7" type="stmt"/>
+        <line num="22" count="2" type="stmt"/>
+      </file>
+      <file name="tracks.controller.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\controllers\tracks.controller.js">
+        <metrics statements="17" coveredstatements="17" conditionals="10" coveredconditionals="10" methods="5" coveredmethods="5"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="7" count="20" type="stmt"/>
+        <line num="8" count="20" type="stmt"/>
+        <line num="13" count="5" type="stmt"/>
+        <line num="14" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="15" count="2" type="stmt"/>
+        <line num="20" count="31" type="stmt"/>
+        <line num="21" count="31" type="cond" truecount="2" falsecount="0"/>
+        <line num="22" count="18" type="stmt"/>
+        <line num="27" count="14" type="stmt"/>
+        <line num="28" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="29" count="12" type="cond" truecount="2" falsecount="0"/>
+        <line num="30" count="6" type="stmt"/>
+        <line num="35" count="11" type="stmt"/>
+        <line num="36" count="11" type="cond" truecount="2" falsecount="0"/>
+        <line num="37" count="8" type="stmt"/>
+        <line num="40" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.routes">
+      <metrics statements="32" coveredstatements="32" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="generator.routes.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\routes\generator.routes.js">
+        <metrics statements="7" coveredstatements="7" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="12" count="2" type="stmt"/>
+      </file>
+      <file name="index.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\routes\index.js">
+        <metrics statements="9" coveredstatements="9" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="11" count="2" type="stmt"/>
+        <line num="12" count="2" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+      </file>
+      <file name="statistics.routes.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\routes\statistics.routes.js">
+        <metrics statements="7" coveredstatements="7" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="12" count="2" type="stmt"/>
+      </file>
+      <file name="tracks.routes.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\routes\tracks.routes.js">
+        <metrics statements="9" coveredstatements="9" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="11" count="2" type="stmt"/>
+        <line num="12" count="2" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.services">
+      <metrics statements="105" coveredstatements="78" conditionals="76" coveredconditionals="58" methods="23" coveredmethods="13"/>
+      <file name="generator.service.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\services\generator.service.js">
+        <metrics statements="26" coveredstatements="9" conditionals="7" coveredconditionals="0" methods="5" coveredmethods="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+        <line num="15" count="2" type="stmt"/>
+        <line num="18" count="0" type="stmt"/>
+        <line num="19" count="0" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+        <line num="33" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="34" count="0" type="stmt"/>
+        <line num="36" count="0" type="stmt"/>
+        <line num="37" count="0" type="stmt"/>
+        <line num="38" count="0" type="stmt"/>
+        <line num="39" count="0" type="stmt"/>
+        <line num="41" count="0" type="stmt"/>
+        <line num="44" count="0" type="stmt"/>
+        <line num="48" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="49" count="0" type="stmt"/>
+        <line num="50" count="0" type="stmt"/>
+        <line num="51" count="0" type="stmt"/>
+        <line num="52" count="0" type="stmt"/>
+        <line num="56" count="0" type="stmt"/>
+        <line num="59" count="2" type="stmt"/>
+      </file>
+      <file name="statistics.service.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\services\statistics.service.js">
+        <metrics statements="21" coveredstatements="21" conditionals="14" coveredconditionals="13" methods="7" coveredmethods="7"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="10" count="10" type="stmt"/>
+        <line num="12" count="10" type="stmt"/>
+        <line num="13" count="62" type="cond" truecount="4" falsecount="0"/>
+        <line num="14" count="62" type="cond" truecount="2" falsecount="0"/>
+        <line num="17" count="10" type="stmt"/>
+        <line num="18" count="21" type="stmt"/>
+        <line num="19" count="11" type="stmt"/>
+        <line num="27" count="17" type="stmt"/>
+        <line num="28" count="17" type="cond" truecount="2" falsecount="0"/>
+        <line num="30" count="16" type="stmt"/>
+        <line num="31" count="16" type="cond" truecount="2" falsecount="0"/>
+        <line num="33" count="15" type="stmt"/>
+        <line num="41" count="7" type="stmt"/>
+        <line num="43" count="7" type="stmt"/>
+        <line num="44" count="12" type="cond" truecount="1" falsecount="1"/>
+        <line num="45" count="12" type="cond" truecount="2" falsecount="0"/>
+        <line num="48" count="7" type="stmt"/>
+        <line num="49" count="8" type="stmt"/>
+        <line num="50" count="2" type="stmt"/>
+        <line num="53" count="2" type="stmt"/>
+      </file>
+      <file name="tracks.service.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\services\tracks.service.js">
+        <metrics statements="45" coveredstatements="45" conditionals="51" coveredconditionals="45" methods="6" coveredmethods="6"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="12" count="40" type="stmt"/>
+        <line num="13" count="40" type="cond" truecount="2" falsecount="0"/>
+        <line num="21" count="20" type="stmt"/>
+        <line num="22" count="20" type="stmt"/>
+        <line num="23" count="20" type="stmt"/>
+        <line num="24" count="20" type="stmt"/>
+        <line num="25" count="20" type="stmt"/>
+        <line num="26" count="20" type="stmt"/>
+        <line num="28" count="20" type="stmt"/>
+        <line num="39" count="5" type="stmt"/>
+        <line num="40" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="42" count="4" type="stmt"/>
+        <line num="43" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="45" count="2" type="stmt"/>
+        <line num="53" count="31" type="stmt"/>
+        <line num="54" count="31" type="cond" truecount="2" falsecount="0"/>
+        <line num="56" count="18" type="stmt"/>
+        <line num="67" count="18" type="stmt"/>
+        <line num="75" count="14" type="stmt"/>
+        <line num="76" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="78" count="13" type="cond" truecount="2" falsecount="0"/>
+        <line num="80" count="12" type="stmt"/>
+        <line num="81" count="12" type="cond" truecount="2" falsecount="0"/>
+        <line num="83" count="6" type="stmt"/>
+        <line num="84" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="85" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="86" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="87" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="88" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="89" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="90" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="91" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="93" count="6" type="stmt"/>
+        <line num="101" count="11" type="stmt"/>
+        <line num="102" count="11" type="cond" truecount="2" falsecount="0"/>
+        <line num="104" count="10" type="stmt"/>
+        <line num="105" count="10" type="cond" truecount="2" falsecount="0"/>
+        <line num="107" count="8" type="stmt"/>
+        <line num="110" count="2" type="stmt"/>
+      </file>
+      <file name="websocket.service.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\services\websocket.service.js">
+        <metrics statements="13" coveredstatements="3" conditionals="4" coveredconditionals="0" methods="5" coveredmethods="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="8" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+        <line num="12" count="0" type="stmt"/>
+        <line num="15" count="0" type="stmt"/>
+        <line num="16" count="0" type="stmt"/>
+        <line num="20" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="21" count="0" type="stmt"/>
+        <line num="22" count="0" type="stmt"/>
+        <line num="23" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="27" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.store">
+      <metrics statements="28" coveredstatements="28" conditionals="10" coveredconditionals="10" methods="16" coveredmethods="16"/>
+      <file name="inMemoryStore.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\store\inMemoryStore.js">
+        <metrics statements="28" coveredstatements="28" conditionals="10" coveredconditionals="10" methods="16" coveredmethods="16"/>
+        <line num="3" count="3" type="stmt"/>
+        <line num="12" count="18" type="stmt"/>
+        <line num="13" count="3" type="stmt"/>
+        <line num="14" count="3" type="stmt"/>
+        <line num="17" count="210" type="stmt"/>
+        <line num="21" count="48" type="stmt"/>
+        <line num="22" count="24" type="cond" truecount="2" falsecount="0"/>
+        <line num="26" count="23" type="stmt"/>
+        <line num="27" count="23" type="stmt"/>
+        <line num="28" count="23" type="stmt"/>
+        <line num="32" count="14" type="stmt"/>
+        <line num="33" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="34" count="7" type="stmt"/>
+        <line num="35" count="7" type="stmt"/>
+        <line num="39" count="31" type="stmt"/>
+        <line num="40" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="41" count="11" type="stmt"/>
+        <line num="42" count="11" type="stmt"/>
+        <line num="46" count="52" type="stmt"/>
+        <line num="47" count="23" type="cond" truecount="2" falsecount="0"/>
+        <line num="48" count="21" type="cond" truecount="2" falsecount="0"/>
+        <line num="49" count="21" type="stmt"/>
+        <line num="50" count="21" type="stmt"/>
+        <line num="54" count="17" type="stmt"/>
+        <line num="58" count="636" type="stmt"/>
+        <line num="59" count="106" type="stmt"/>
+        <line num="60" count="106" type="stmt"/>
+        <line num="63" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.validators">
+      <metrics statements="43" coveredstatements="43" conditionals="56" coveredconditionals="55" methods="1" coveredmethods="1"/>
+      <file name="track.validator.js" path="C:\Users\mariu\OneDrive\Documents\GitHub\Omni\omni-player\backend\src\validators\track.validator.js">
+        <metrics statements="43" coveredstatements="43" conditionals="56" coveredconditionals="55" methods="1" coveredmethods="1"/>
+        <line num="3" count="3" type="stmt"/>
+        <line num="4" count="3" type="stmt"/>
+        <line num="7" count="3" type="stmt"/>
+        <line num="9" count="3" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+        <line num="11" count="3" type="stmt"/>
+        <line num="12" count="3" type="stmt"/>
+        <line num="13" count="3" type="stmt"/>
+        <line num="24" count="78" type="stmt"/>
+        <line num="26" count="78" type="cond" truecount="2" falsecount="0"/>
+        <line num="27" count="54" type="cond" truecount="5" falsecount="0"/>
+        <line num="28" count="7" type="stmt"/>
+        <line num="29" count="47" type="cond" truecount="2" falsecount="0"/>
+        <line num="30" count="2" type="stmt"/>
+        <line num="32" count="24" type="cond" truecount="2" falsecount="0"/>
+        <line num="33" count="9" type="cond" truecount="2" falsecount="0"/>
+        <line num="34" count="4" type="stmt"/>
+        <line num="35" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="36" count="2" type="stmt"/>
+        <line num="40" count="78" type="cond" truecount="2" falsecount="0"/>
+        <line num="41" count="54" type="cond" truecount="5" falsecount="0"/>
+        <line num="42" count="5" type="stmt"/>
+        <line num="43" count="49" type="cond" truecount="2" falsecount="0"/>
+        <line num="44" count="2" type="stmt"/>
+        <line num="46" count="24" type="cond" truecount="2" falsecount="0"/>
+        <line num="47" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="48" count="2" type="stmt"/>
+        <line num="49" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="50" count="1" type="stmt"/>
+        <line num="54" count="78" type="cond" truecount="4" falsecount="0"/>
+        <line num="55" count="5" type="stmt"/>
+        <line num="58" count="78" type="cond" truecount="5" falsecount="0"/>
+        <line num="59" count="4" type="stmt"/>
+        <line num="62" count="78" type="cond" truecount="4" falsecount="0"/>
+        <line num="63" count="4" type="stmt"/>
+        <line num="66" count="78" type="cond" truecount="4" falsecount="0"/>
+        <line num="67" count="2" type="stmt"/>
+        <line num="70" count="78" type="cond" truecount="4" falsecount="0"/>
+        <line num="71" count="2" type="stmt"/>
+        <line num="74" count="78" type="cond" truecount="4" falsecount="0"/>
+        <line num="75" count="2" type="stmt"/>
+        <line num="78" count="78" type="stmt"/>
+        <line num="81" count="3" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>

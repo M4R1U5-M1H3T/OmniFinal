@@ -1,0 +1,384 @@
+/* FocusMode.css — Full-viewport overlay, escapes the #root container */
+
+/* === CONTAINER === */
+.focus-container {
+  position: fixed;        /* ← KEY FIX: fixed, not relative, so it fills the whole screen */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Saira', sans-serif;
+  color: white;
+  z-index: 100;
+}
+
+/* === BLURRED BACKGROUND === */
+.focus-background {
+  position: absolute;
+  top: -5%;
+  left: -5%;
+  width: 110%;
+  height: 110%;
+  background-size: cover;
+  background-position: center;
+  filter: blur(60px) brightness(0.55);
+  z-index: 1;
+  transform: scale(1.05); /* Prevent blur edge artifacts */
+}
+
+/* === TOP NAV === */
+.focus-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: clamp(16px, 3vh, 30px) clamp(20px, 4vw, 50px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.back-btn {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  font-family: 'Saira', sans-serif;
+  font-size: clamp(14px, 2vw, 18px);
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 20px;
+  border-radius: 30px;
+  backdrop-filter: blur(10px);
+  transition: background 0.2s;
+}
+.back-btn:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.focus-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Saira Stencil One', sans-serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+}
+
+.focus-logo img {
+  width: clamp(30px, 4vw, 40px);
+  height: clamp(30px, 4vw, 40px);
+}
+
+/* === CENTER CONTENT === */
+.focus-center {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 90px); /* Leave room for player bar */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 5;
+}
+
+.focus-art {
+  width: clamp(200px, 35vw, 450px);
+  height: clamp(200px, 35vw, 450px);
+  object-fit: cover;
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.8);
+  border-radius: 4px;
+  transform: rotate(-5deg);
+  z-index: 6;
+  animation: slideInArt 0.9s cubic-bezier(0.34, 1.36, 0.64, 1) forwards;
+}
+
+.focus-title {
+  position: absolute;
+  bottom: 80px;
+  right: clamp(20px, 5vw, 80px);
+  font-size: clamp(60px, 12vw, 180px);
+  font-weight: 900;
+  margin: 0;
+  line-height: 0.85;
+  color: rgba(255, 255, 255, 0.88);
+  z-index: 7;
+  text-shadow: 0 10px 40px rgba(0, 0, 0, 0.9);
+  animation: slideInText 1s cubic-bezier(0.34, 1.2, 0.64, 1) forwards;
+  pointer-events: none;
+  /* Keep title from overflowing on small screens */
+  max-width: 65vw;
+  text-align: right;
+}
+
+/* === BOTTOM PLAYER BAR === */
+.focus-player-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background: rgba(6, 10, 18, 0.9);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 clamp(20px, 4vw, 60px);
+  z-index: 8;
+}
+
+.focus-player-bar .player-controls {
+  width: min(600px, 55%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.focus-player-bar .play-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.focus-player-bar .play-buttons button {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.8);
+  font-size: 20px;
+  cursor: pointer;
+  margin: 0 12px;
+  transition: color 0.2s, transform 0.15s;
+}
+.focus-player-bar .play-buttons button:hover {
+  color: white;
+  transform: scale(1.1);
+}
+
+.focus-player-bar .play-btn {
+  background: white !important;
+  color: black !important;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px !important;
+}
+
+.focus-player-bar .progress-bar-container {
+  width: 100%;
+}
+
+.focus-player-bar .progress-line {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  width: 100%;
+  cursor: pointer;
+  position: relative;
+}
+.focus-player-bar .progress-line:hover .progress-fill::after {
+  opacity: 1;
+}
+
+.focus-player-bar .progress-fill {
+  height: 100%;
+  width: 40%;
+  background: white;
+  border-radius: 2px;
+  position: relative;
+}
+.focus-player-bar .progress-fill::after {
+  content: '';
+  position: absolute;
+  right: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 12px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+/* Track info left side */
+.focus-track-info {
+  position: absolute;
+  left: clamp(20px, 4vw, 60px);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.focus-track-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+}
+.focus-track-artist {
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+}
+
+.focus-player-bar .volume-control {
+  position: absolute;
+  right: clamp(20px, 4vw, 60px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 10px;
+  gap: 5px;
+  color: rgba(255,255,255,0.7);
+}
+
+.focus-player-bar .volume-line {
+  height: 3px;
+  width: 80px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.focus-player-bar .volume-fill {
+  height: 100%;
+  width: 70%;
+  background: white;
+  border-radius: 2px;
+}
+
+/* === ANIMATIONS === */
+@keyframes slideInArt {
+  from { opacity: 0; transform: translateY(60px) rotate(-12deg); }
+  to   { opacity: 1; transform: translateY(0)   rotate(-5deg); }
+}
+
+@keyframes slideInText {
+  from { opacity: 0; transform: translateX(80px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .focus-title {
+    font-size: clamp(40px, 14vw, 90px);
+    right: 16px;
+    bottom: 100px;
+    max-width: 80vw;
+  }
+
+  .focus-art {
+    width: clamp(160px, 55vw, 280px);
+    height: clamp(160px, 55vw, 280px);
+  }
+
+  .focus-center {
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 100px;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .focus-player-bar .player-controls {
+    width: 70%;
+  }
+
+  .focus-track-info {
+    display: none; /* Hide on small screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .focus-nav {
+    padding: 14px 16px;
+  }
+
+  .focus-player-bar {
+    height: 100px;
+  }
+}
+
+/* --- MOBILE LAYOUT: Focus Mode --- */
+@media (max-width: 768px) {
+  /* 1. Lock the container to exactly the height of the phone screen */
+  .focus-container {
+    height: 100vh;
+    height: 100dvh; /* Accounts for mobile browser URL bars */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  /* 2. Top Nav adjustments */
+  .focus-nav {
+    padding: 16px 20px;
+    background: transparent;
+  }
+
+  /* 3. The center section takes exactly the remaining space */
+  .focus-center {
+    flex: 1; /* Grow to fill the middle */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    min-height: 0; /* Prevents flexbox from overflowing */
+  }
+
+  /* 4. Force the huge album art to shrink and fit the screen beautifully */
+  .focus-art {
+    width: 100%;
+    height: auto;
+    max-width: 280px;  /* Keep it from getting too wide on tablets */
+    max-height: 280px;  /* Keep it from pushing the text down too far */
+    object-fit: cover;
+    aspect-ratio: 1 / 1; /* Keep it perfectly square */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Add a nice floating shadow */
+    margin-bottom: 20px;
+  }
+
+  .focus-title {
+    font-size: clamp(62px, 16vw, 88px);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0;
+
+    position: absolute;
+    bottom: 35px;
+    right: 5%;
+    text-align: right;
+  }
+
+  /* 5. Mobile Player Bar Layout */
+  .focus-player-bar {
+    display: flex;
+    flex-direction: column; /* Stack the song info and the play buttons */
+    padding: 20px 20px 30px 20px;
+    height: auto;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px); /* Optional: cool blur effect on the player */
+    gap: 15px;
+  }
+
+  /* Center the song info */
+  .focus-track-info {
+    text-align: center;
+    width: 100%;
+  }
+
+  /* Make controls take full width */
+  .focus-player-bar .player-controls {
+    width: 100%;
+  }
+
+  /* Hide the volume slider on mobile to save space (phones have physical buttons) */
+  .focus-player-bar .volume-control {
+    display: none;
+  }
+}
